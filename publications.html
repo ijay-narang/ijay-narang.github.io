@@ -38,10 +38,22 @@
       <h2>Machine Learning</h2>
       <ol class="publications">
         <li class="publication" id="glimpsebc">
-          <p class="venue"><span class="pub-status pub-status-submission">Preprint</span> <span class="pub-date">2027</span></p>
+          <p class="venue"><span class="pub-status pub-status-submission">Preprint</span> <span class="pub-date">2026</span></p>
           <div class="pub-content">
             <h3>GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations</h3>
             <p class="authors"><strong>Ijay Narang</strong> and Jia Deng</p>
+            <div class="pub-actions">
+              <button type="button" class="toggle" data-target="abs-glimpsebc">Abs</button>
+              <button type="button" class="toggle" data-target="bib-glimpsebc">Bib</button>
+              <a href="https://arxiv.org/abs/2612.06251" target="_blank" rel="noreferrer">arXiv</a>
+            </div>
+            <div id="abs-glimpsebc" class="pub-detail">Visual policies often process entire camera frames at every step, despite only small regions being relevant to control. In this paper, we study behavioral cloning subject to a hard pixel constraint. We introduce GlimpseBC, a simple learning algorithm in which a model jointly learns where to look and what to do from offline global view trajectories. Our model uses a differentiable crop to learn where to look from full-frame trajectories during training and a hard crop during inference, ensuring that it cannot access full-frame observations. On RoboMimic and Push-T, our models are competitive with full-frame policies (with comparable architecture) while reducing the computational cost in both training and inference. We additionally use the LIBERO-Spatial benchmark to study where narrow glimpses struggle. Code is available at <a href="https://github.com/ijay-narang/GlimpseBC" target="_blank" rel="noreferrer">GitHub</a>.</div>
+            <pre id="bib-glimpsebc" class="pub-detail"><code>@article{NarangDeng2026glimpsebc,
+  title = {{GlimpseBC}: Learning Saccadic Visual Policies from Global View Demonstrations},
+  author = {Narang, Ijay and Deng, Jia},
+  journal = {arXiv preprint arXiv:2612.06251},
+  year = {2026}
+}</code></pre>
           </div>
         </li>
 
